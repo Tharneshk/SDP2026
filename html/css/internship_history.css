@@ -1,0 +1,132 @@
+
+/* MAIN CONTENT */
+
+main {
+    margin-left: 235px;
+    padding: 35px;
+    background-color: #f4f7fc;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.page-title {
+    margin-bottom: 30px;
+}
+.page-title h2 {
+    color: #203f6c;
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+.page-title p {
+    text-align:center;
+    color: #777777;
+}
+.internship-container {
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    gap: 22px;
+    width:100%;
+    max-width: 850px;
+}
+.internship-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #dce3ed;
+}
+.card-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.card-heading h3 {
+    color: #203f6c;
+    font-size: 21px;
+    margin: 0;
+}
+.status {
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+.cleared {
+    background-color: #d9f3e6;
+    color: #16834f;
+}
+.pending {
+    background-color: #fff0d4;
+    color: #a56b0b;
+}
+.selected {
+    background-color: #dceaff;
+    color: #245a9a;
+}
+.progress-section {
+    margin-top: 25px;
+}
+.progress-line {
+    display: flex;
+    gap: 5px;
+    width: 100%;
+}
+.progress-line span {
+    height: 7px;
+    flex: 1;
+    background-color: #dce2e9;
+    border-radius: 10px;
+}
+.progress-line span.completed {
+    background-color: #27966b;
+}
+.progress-labels {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+.progress-labels span {
+    font-size: 12px;
+    color: #777;
+    text-align: center;
+}
+.msg {
+    margin-top: 25px;
+    font-size: 14px;
+}
+.success-msg {
+    color: #16834f;
+}
+.pending-msg {
+    color: #a56b0b;
+}
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #eee;
+    padding-top: 18px;
+    margin-top: 18px;
+}
+.card-footer span {
+    color: #555;
+    font-size: 14px;
+}
+.card-footer button {
+    background-color: #278f98;
+    border: none;
+    padding: 9px 18px;
+    border-radius: 5px;
+}
+
+.card-footer button a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.card-footer button:hover {
+    background-color: #206e78;
+}
